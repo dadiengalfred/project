@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "main": "expo/AppEntry.js",
   "scripts": {
-    "start": "node init && expo start",
+    "start": "expo start",
     "android": "expo run:android",
     "ios": "expo run:ios",
     "web": "expo start --web",
-    "build": "node init && echo 'No build step required'"
+    "build": "echo 'No build step required'"
   },
   "dependencies": {
     "@adsesugh/monnify-react-native": "^1.0.4",
